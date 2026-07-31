@@ -1,0 +1,75 @@
+{
+  "slug": "pindrop",
+  "stage": "built",
+  "idea": {
+    "slug": "pindrop",
+    "title": "PinDrop",
+    "tagline": "Curate trips, one pin at a time",
+    "description": "PinDrop is a visual bookmarking app for travelers that saves a location with a photo, note, and tag via a simple form, then organizes pins into editable routes on an interactive Mapbox map. Users can filter by tag, date, or mood, and export the map as a shareable link.",
+    "niche": "Travelers and trip planners who want a visual, map-based way to curate and relive their favorite spots.",
+    "pages": [
+      "/",
+      "/tool"
+    ],
+    "visualCraft": "paper",
+    "visualDirection": "Light, editorial travel journal aesthetic with a clean serif display, lots of whitespace, and card-based pin layouts. Signature beat: a large circular map icon that doubles as the primary logo and app bar.",
+    "colorPalette": {
+      "bg": "#FAF9F6",
+      "fg": "#1C1B1A",
+      "accent": "#7A9E7E",
+      "muted": "#B8B5B1"
+    },
+    "fontPairing": {
+      "display": "Literata",
+      "body": "Inter"
+    },
+    "features": [
+      "Add pins with photo, note, tag, and mood via a simple form",
+      "Interactive Mapbox map showing all pins with popups",
+      "Filter pins by tag, date, or mood",
+      "Create and edit routes by dragging pins in order",
+      "Export the current map view and pins as a shareable link"
+    ],
+    "scopeNotes": "Keep to single-user, no auth, no backend. Use localStorage for pin persistence. No social features or complex route optimization. Mapbox token is injected by Autodev.",
+    "usesAi": false,
+    "libraries": [
+      "mapbox"
+    ]
+  },
+  "customBrief": "PinDrop is a visual bookmarking app for travelers that saves a location with a photo, note, and tag via a simple form, then organizes pins into editable routes on an interactive Mapbox map. Users can filter by tag, date, or mood, and export the map as a shareable link. Perfect for trip planners who want to curate and relive favorite spots without managing complex spreadsheets or generic social feeds.",
+  "submitToOrynth": true,
+  "siteDir": "C:\\Users\\noahw\\Downloads\\CodingProjects\\OrynthAutoDev\\projects\\pindrop",
+  "updatedAt": "2026-07-31T02:34:14.181Z",
+  "brand": {
+    "title": "PinDrop",
+    "tagline": "Curate trips, one pin at a time",
+    "description": "PinDrop is a visual bookmarking app for travelers that saves a location with a photo, note, and tag via a simple form, then organizes pins into editable routes on an interactive Mapbox map. Users can filter by tag, date, or mood, and export the map as a shareable link.",
+    "voice": "Gentle, informed, and quietly enthusiastic — like a well-traveled friend sharing their favorite spots over coffee, with a touch of editorial polish.",
+    "tone": "calm, precise, editorial, warm, considered, understated",
+    "sections": [
+      {
+        "name": "A New Way to Keep Your Travels",
+        "purpose": "Introduce the core value proposition: visual bookmarking for travelers.",
+        "visualBeat": "A large, hand-drawn style map pin with a small photo inside, floating above a soft collage of travel photos on paper texture."
+      },
+      {
+        "name": "Pin It, Relive It",
+        "purpose": "Explain the pin creation process and how it enhances memory keeping.",
+        "visualBeat": "A sequence of three paper cards, each showing a step: photo, note, tag — connected by a thin dotted line like a route on a map."
+      },
+      {
+        "name": "Your Journeys, Mapped",
+        "purpose": "Showcase the interactive map and route building features.",
+        "visualBeat": "A large paper map with pins connected by a dashed line, one pin highlighted with a subtle pull-out detail showing a photo and note."
+      },
+      {
+        "name": "Find Any Moment, Instantly",
+        "purpose": "Highlight the filtering and organization capabilities.",
+        "visualBeat": "A grid of smaller pins with tag clouds and mood filters as paper tags, with a magnifying glass subtly resting on the corner."
+      }
+    ],
+    "heroComposition": "First viewport: Elegant serif headline 'PinDrop' centered above a large circular map icon (≥72px) with a pin integrated, a short tagline below, and a single 'Start Exploring' button, all on a warm off-white background with generous whitespace and a subtle paper texture.",
+    "logoSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><circle cx=\"60\" cy=\"55\" r=\"40\" fill=\"none\" stroke=\"#7A9E7E\" stroke-width=\"6\"/><path d=\"M60 55 L85 85\" stroke=\"#1C1B1A\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"55\" r=\"14\" fill=\"#7A9E7E\"/><circle cx=\"60\" cy=\"55\" r=\"5\" fill=\"#FAF9F6\"/></svg>",
+    "logoMarkDescription": "A circular ring (thin stroke) represents the map; inside, a filled pin shape is formed by a small dot (the pin head) with a diagonal line extending to the ring's edge, suggesting a map pin. The pin head is solid, the line is thick and rounded, and the whole mark is balanced with the ring."
+  }
+}

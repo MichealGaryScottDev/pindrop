@@ -1,0 +1,35 @@
+{
+  "slug": "pindrop",
+  "title": "PinDrop",
+  "tagline": "Curate trips, one pin at a time",
+  "description": "PinDrop is a visual bookmarking app for travelers that saves a location with a photo, note, and tag via a simple form, then organizes pins into editable routes on an interactive Mapbox map. Users can filter by tag, date, or mood, and export the map as a shareable link.",
+  "niche": "Travelers and trip planners who want a visual, map-based way to curate and relive their favorite spots.",
+  "pages": [
+    "/",
+    "/tool"
+  ],
+  "visualCraft": "paper",
+  "visualDirection": "Light, editorial travel journal aesthetic with a clean serif display, lots of whitespace, and card-based pin layouts. Signature beat: a large circular map icon that doubles as the primary logo and app bar.",
+  "colorPalette": {
+    "bg": "#FAF9F6",
+    "fg": "#1C1B1A",
+    "accent": "#7A9E7E",
+    "muted": "#B8B5B1"
+  },
+  "fontPairing": {
+    "display": "Literata",
+    "body": "Inter"
+  },
+  "features": [
+    "Add pins with photo, note, tag, and mood via a simple form",
+    "Interactive Mapbox map showing all pins with popups",
+    "Filter pins by tag, date, or mood",
+    "Create and edit routes by dragging pins in order",
+    "Export the current map view and pins as a shareable link"
+  ],
+  "scopeNotes": "Keep to single-user, no auth, no backend. Use localStorage for pin persistence. No social features or complex route optimization. Mapbox token is injected by Autodev.",
+  "usesAi": false,
+  "libraries": [
+    "mapbox"
+  ]
+}

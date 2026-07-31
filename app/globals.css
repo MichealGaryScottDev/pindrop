@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 20% 97%; /* #FAF9F6 */
+    --foreground: 30 3% 11%; /* #1C1B1A */
+    --card: 40 14% 94%; /* Soft paper sheet */
+    --card-foreground: 30 3% 11%;
+    --primary: 117 12% 55%; /* #7A9E7E */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 40 8% 90%;
+    --secondary-foreground: 30 3% 11%;
+    --muted: 30 5% 83%; /* ~#B8B5B1 but lighter for bg */
+    --muted-foreground: 30 3% 45%;
+    --accent: 117 12% 55%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 50% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 30 5% 83%;
+    --input: 30 5% 83%;
+    --ring: 117 12% 55%;
+    --radius: 1rem;
+
+    --font-display: "Literata", serif;
+    --font-body: "Inter", sans-serif;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+}
+
+/* Soft paper texture wash — no purple mesh */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(ellipse 80% 50% at 50% -10%, hsla(117, 12%, 55%, 0.06), transparent 55%),
+    #faf9f6;
+  pointer-events: none;
+}
